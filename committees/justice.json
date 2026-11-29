@@ -2,7 +2,7 @@
   "activity": {
     "current_members": 11,
     "formal_meetings_held": 211,
-    "mean_member_attendance_pct": 99.6,
+    "mean_member_attendance_pct": 100.0,
     "meetings_with_attendance_published": 70
   },
   "category": "Select",
@@ -1013,6 +1013,25 @@
           "is_chair": false,
           "role": "Member",
           "start": "2024-10-21"
+        }
+      ]
+    },
+    {
+      "attendance": {
+        "attendance_pct": 100.0,
+        "meetings_attended": 6,
+        "meetings_available": 6
+      },
+      "file": "mps/5323.json",
+      "member_id": 5323,
+      "name": "Matt Bishop",
+      "party": "Labour",
+      "roles": [
+        {
+          "end": "2026-11-23",
+          "is_chair": false,
+          "role": "Member",
+          "start": "2025-03-17"
         }
       ]
     }

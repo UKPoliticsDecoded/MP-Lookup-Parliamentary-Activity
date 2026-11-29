@@ -2,7 +2,7 @@
   "activity": {
     "current_members": 11,
     "formal_meetings_held": 274,
-    "mean_member_attendance_pct": 99.78,
+    "mean_member_attendance_pct": 99.94,
     "meetings_with_attendance_published": 271
   },
   "category": "Select",
@@ -741,6 +741,25 @@
           "is_chair": false,
           "role": "Member",
           "start": "2024-10-28"
+        }
+      ]
+    },
+    {
+      "attendance": {
+        "attendance_pct": 100.0,
+        "meetings_attended": 36,
+        "meetings_available": 36
+      },
+      "file": "mps/5354.json",
+      "member_id": 5354,
+      "name": "Cameron Thomas",
+      "party": "Independent",
+      "roles": [
+        {
+          "end": "2026-11-23",
+          "is_chair": false,
+          "role": "Member",
+          "start": "2025-11-13"
         }
       ]
     }
