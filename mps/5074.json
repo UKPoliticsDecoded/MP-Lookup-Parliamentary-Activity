@@ -31,7 +31,7 @@
   },
   "activity_summary": {
     "committee_attendance_pct": 100.0,
-    "committee_memberships": 2,
+    "committee_memberships": 3,
     "debate_contributions": 83,
     "voting_participation_pct": 82.58,
     "written_questions": 39
@@ -41,6 +41,14 @@
       "attendance_pct": null,
       "committee": "Immigration and Asylum Bill",
       "committee_id": 843,
+      "is_current": true,
+      "meetings_attended": 0,
+      "meetings_available": 0
+    },
+    {
+      "attendance_pct": null,
+      "committee": "Public Administration and Constitutional Affairs Committee",
+      "committee_id": 327,
       "is_current": true,
       "meetings_attended": 0,
       "meetings_available": 0
@@ -71,6 +79,22 @@
           }
         ],
         "slug": "immigration-and-asylum-bill"
+      },
+      {
+        "committee": "Public Administration and Constitutional Affairs Committee",
+        "committee_id": 327,
+        "file": "committees/public-administration-and-constitutional-affairs.json",
+        "is_chair": false,
+        "is_current": true,
+        "roles": [
+          {
+            "end": null,
+            "is_chair": false,
+            "role": "Member",
+            "start": "2026-11-30"
+          }
+        ],
+        "slug": "public-administration-and-constitutional-affairs"
       },
       {
         "committee": "Select Committee on the Armed Forces Bill",

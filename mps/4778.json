@@ -61,12 +61,20 @@
   },
   "activity_summary": {
     "committee_attendance_pct": 100.0,
-    "committee_memberships": 1,
+    "committee_memberships": 2,
     "debate_contributions": 1792,
     "voting_participation_pct": 88.58,
     "written_questions": 816
   },
   "committee_attendance": [
+    {
+      "attendance_pct": 100.0,
+      "committee": "Education Committee",
+      "committee_id": 203,
+      "is_current": true,
+      "meetings_attended": 1,
+      "meetings_available": 1
+    },
     {
       "attendance_pct": null,
       "committee": "Highways (Financing) Bill",
@@ -190,6 +198,22 @@
   ],
   "committees": {
     "current": [
+      {
+        "committee": "Education Committee",
+        "committee_id": 203,
+        "file": "committees/education.json",
+        "is_chair": false,
+        "is_current": true,
+        "roles": [
+          {
+            "end": null,
+            "is_chair": false,
+            "role": "Member",
+            "start": "2026-11-30"
+          }
+        ],
+        "slug": "education"
+      },
       {
         "committee": "Highways (Financing) Bill",
         "committee_id": 854,

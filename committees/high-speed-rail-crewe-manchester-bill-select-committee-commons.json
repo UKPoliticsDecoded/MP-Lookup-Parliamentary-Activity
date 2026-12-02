@@ -1,6 +1,6 @@
 {
   "activity": {
-    "current_members": 0,
+    "current_members": 3,
     "formal_meetings_held": 33,
     "mean_member_attendance_pct": 100.0,
     "meetings_with_attendance_published": 1
@@ -17,7 +17,83 @@
   "id": 597,
   "is_current": true,
   "lead_house": null,
-  "members": [],
+  "members": [
+    {
+      "attendance": {
+        "attendance_pct": 100.0,
+        "meetings_attended": 1,
+        "meetings_available": 1
+      },
+      "file": "mps/3957.json",
+      "member_id": 3957,
+      "name": "Martin Vickers",
+      "party": "Conservative",
+      "roles": [
+        {
+          "end": "2024-05-30",
+          "is_chair": false,
+          "role": "Member",
+          "start": "2022-12-13"
+        },
+        {
+          "end": null,
+          "is_chair": false,
+          "role": "Member",
+          "start": "2024-07-25"
+        }
+      ]
+    },
+    {
+      "attendance": {
+        "attendance_pct": 100.0,
+        "meetings_attended": 1,
+        "meetings_available": 1
+      },
+      "file": "mps/3973.json",
+      "member_id": 3973,
+      "name": "Grahame Morris",
+      "party": "Labour",
+      "roles": [
+        {
+          "end": "2024-05-30",
+          "is_chair": false,
+          "role": "Member",
+          "start": "2022-12-13"
+        },
+        {
+          "end": null,
+          "is_chair": false,
+          "role": "Member",
+          "start": "2024-07-25"
+        }
+      ]
+    },
+    {
+      "attendance": {
+        "attendance_pct": 100.0,
+        "meetings_attended": 1,
+        "meetings_available": 1
+      },
+      "file": "mps/4747.json",
+      "member_id": 4747,
+      "name": "Tahir Ali",
+      "party": "Labour",
+      "roles": [
+        {
+          "end": "2024-05-30",
+          "is_chair": false,
+          "role": "Member",
+          "start": "2023-02-06"
+        },
+        {
+          "end": null,
+          "is_chair": false,
+          "role": "Member",
+          "start": "2024-07-25"
+        }
+      ]
+    }
+  ],
   "membership_history": [
     {
       "attendance": {
@@ -69,44 +145,6 @@
         "meetings_attended": 1,
         "meetings_available": 1
       },
-      "file": "mps/3957.json",
-      "member_id": 3957,
-      "name": "Martin Vickers",
-      "party": "Conservative",
-      "roles": [
-        {
-          "end": "2024-05-30",
-          "is_chair": false,
-          "role": "Member",
-          "start": "2022-12-13"
-        }
-      ]
-    },
-    {
-      "attendance": {
-        "attendance_pct": 100.0,
-        "meetings_attended": 1,
-        "meetings_available": 1
-      },
-      "file": "mps/3973.json",
-      "member_id": 3973,
-      "name": "Grahame Morris",
-      "party": "Labour",
-      "roles": [
-        {
-          "end": "2024-05-30",
-          "is_chair": false,
-          "role": "Member",
-          "start": "2022-12-13"
-        }
-      ]
-    },
-    {
-      "attendance": {
-        "attendance_pct": 100.0,
-        "meetings_attended": 1,
-        "meetings_available": 1
-      },
       "file": "mps/4412.json",
       "member_id": 4412,
       "name": "Dr Lisa Cameron",
@@ -136,25 +174,6 @@
           "is_chair": false,
           "role": "Member",
           "start": "2022-12-13"
-        }
-      ]
-    },
-    {
-      "attendance": {
-        "attendance_pct": 100.0,
-        "meetings_attended": 1,
-        "meetings_available": 1
-      },
-      "file": "mps/4747.json",
-      "member_id": 4747,
-      "name": "Tahir Ali",
-      "party": "Labour",
-      "roles": [
-        {
-          "end": "2024-05-30",
-          "is_chair": false,
-          "role": "Member",
-          "start": "2023-02-06"
         }
       ]
     },

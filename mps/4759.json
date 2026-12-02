@@ -51,20 +51,12 @@
   },
   "activity_summary": {
     "committee_attendance_pct": 100.0,
-    "committee_memberships": 1,
+    "committee_memberships": 0,
     "debate_contributions": 469,
     "voting_participation_pct": 80.74,
     "written_questions": 102
   },
   "committee_attendance": [
-    {
-      "attendance_pct": 100.0,
-      "committee": "Work and Pensions Committee",
-      "committee_id": 164,
-      "is_current": true,
-      "meetings_attended": 33,
-      "meetings_available": 33
-    },
     {
       "attendance_pct": null,
       "committee": "Committee of Selection",
@@ -136,27 +128,18 @@
       "is_current": false,
       "meetings_attended": 0,
       "meetings_available": 0
+    },
+    {
+      "attendance_pct": 100.0,
+      "committee": "Work and Pensions Committee",
+      "committee_id": 164,
+      "is_current": false,
+      "meetings_attended": 33,
+      "meetings_available": 33
     }
   ],
   "committees": {
-    "current": [
-      {
-        "committee": "Work and Pensions Committee",
-        "committee_id": 164,
-        "file": "committees/work-and-pensions.json",
-        "is_chair": false,
-        "is_current": true,
-        "roles": [
-          {
-            "end": null,
-            "is_chair": false,
-            "role": "Member",
-            "start": "2025-10-21"
-          }
-        ],
-        "slug": "work-and-pensions"
-      }
-    ],
+    "current": [],
     "history": [
       {
         "committee": "Committee of Selection",
@@ -307,6 +290,22 @@
           }
         ],
         "slug": "retained-eu-law-revocation-and-reform-bill"
+      },
+      {
+        "committee": "Work and Pensions Committee",
+        "committee_id": 164,
+        "file": "committees/work-and-pensions.json",
+        "is_chair": false,
+        "is_current": false,
+        "roles": [
+          {
+            "end": null,
+            "is_chair": false,
+            "role": "Member",
+            "start": "2025-10-21"
+          }
+        ],
+        "slug": "work-and-pensions"
       }
     ]
   },

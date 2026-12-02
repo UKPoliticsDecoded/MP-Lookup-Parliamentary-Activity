@@ -55,7 +55,7 @@
   },
   "activity_summary": {
     "committee_attendance_pct": 100.0,
-    "committee_memberships": 2,
+    "committee_memberships": 3,
     "debate_contributions": 563,
     "voting_participation_pct": 80.68,
     "written_questions": 314
@@ -73,6 +73,14 @@
       "attendance_pct": null,
       "committee": "Space Industry (Indemnities) Bill",
       "committee_id": 803,
+      "is_current": true,
+      "meetings_attended": 0,
+      "meetings_available": 0
+    },
+    {
+      "attendance_pct": null,
+      "committee": "Work and Pensions Committee",
+      "committee_id": 164,
       "is_current": true,
       "meetings_attended": 0,
       "meetings_available": 0
@@ -207,6 +215,22 @@
           }
         ],
         "slug": "space-industry-indemnities-bill-803"
+      },
+      {
+        "committee": "Work and Pensions Committee",
+        "committee_id": 164,
+        "file": "committees/work-and-pensions.json",
+        "is_chair": false,
+        "is_current": true,
+        "roles": [
+          {
+            "end": null,
+            "is_chair": false,
+            "role": "Member",
+            "start": "2026-11-30"
+          }
+        ],
+        "slug": "work-and-pensions"
       }
     ],
     "history": [

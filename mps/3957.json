@@ -55,7 +55,7 @@
   },
   "activity_summary": {
     "committee_attendance_pct": 100.0,
-    "committee_memberships": 3,
+    "committee_memberships": 4,
     "debate_contributions": 710,
     "voting_participation_pct": 80.85,
     "written_questions": 105
@@ -78,20 +78,20 @@
       "meetings_available": 14
     },
     {
+      "attendance_pct": 100.0,
+      "committee": "High Speed Rail (Crewe - Manchester) Bill Select Committee (Commons)",
+      "committee_id": 597,
+      "is_current": true,
+      "meetings_attended": 1,
+      "meetings_available": 1
+    },
+    {
       "attendance_pct": null,
       "committee": "Panel of Chairs",
       "committee_id": 11,
       "is_current": true,
       "meetings_attended": 0,
       "meetings_available": 0
-    },
-    {
-      "attendance_pct": 100.0,
-      "committee": "High Speed Rail (Crewe - Manchester) Bill Select Committee (Commons)",
-      "committee_id": 597,
-      "is_current": false,
-      "meetings_attended": 1,
-      "meetings_available": 1
     },
     {
       "attendance_pct": null,
@@ -181,6 +181,28 @@
         "slug": "ecclesiastical"
       },
       {
+        "committee": "High Speed Rail (Crewe - Manchester) Bill Select Committee (Commons)",
+        "committee_id": 597,
+        "file": "committees/high-speed-rail-crewe-manchester-bill-select-committee-commons.json",
+        "is_chair": false,
+        "is_current": true,
+        "roles": [
+          {
+            "end": "2024-05-30",
+            "is_chair": false,
+            "role": "Member",
+            "start": "2022-12-13"
+          },
+          {
+            "end": null,
+            "is_chair": false,
+            "role": "Member",
+            "start": "2024-07-25"
+          }
+        ],
+        "slug": "high-speed-rail-crewe-manchester-bill-select-committee-commons"
+      },
+      {
         "committee": "Panel of Chairs",
         "committee_id": 11,
         "file": "committees/panel-of-chairs.json",
@@ -204,22 +226,6 @@
       }
     ],
     "history": [
-      {
-        "committee": "High Speed Rail (Crewe - Manchester) Bill Select Committee (Commons)",
-        "committee_id": 597,
-        "file": "committees/high-speed-rail-crewe-manchester-bill-select-committee-commons.json",
-        "is_chair": false,
-        "is_current": false,
-        "roles": [
-          {
-            "end": "2024-05-30",
-            "is_chair": false,
-            "role": "Member",
-            "start": "2022-12-13"
-          }
-        ],
-        "slug": "high-speed-rail-crewe-manchester-bill-select-committee-commons"
-      },
       {
         "committee": "Home Affairs Committee",
         "committee_id": 83,

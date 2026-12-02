@@ -30,13 +30,21 @@
     "written_questions": 3083
   },
   "activity_summary": {
-    "committee_attendance_pct": null,
-    "committee_memberships": 0,
+    "committee_attendance_pct": 100.0,
+    "committee_memberships": 1,
     "debate_contributions": 228,
     "voting_participation_pct": 72.82,
     "written_questions": 3083
   },
   "committee_attendance": [
+    {
+      "attendance_pct": 100.0,
+      "committee": "Transport Committee",
+      "committee_id": 153,
+      "is_current": true,
+      "meetings_attended": 1,
+      "meetings_available": 1
+    },
     {
       "attendance_pct": null,
       "committee": "Crown Estate Bill [HL]",
@@ -55,7 +63,24 @@
     }
   ],
   "committees": {
-    "current": [],
+    "current": [
+      {
+        "committee": "Transport Committee",
+        "committee_id": 153,
+        "file": "committees/transport.json",
+        "is_chair": false,
+        "is_current": true,
+        "roles": [
+          {
+            "end": null,
+            "is_chair": false,
+            "role": "Member",
+            "start": "2026-11-30"
+          }
+        ],
+        "slug": "transport"
+      }
+    ],
     "history": [
       {
         "committee": "Crown Estate Bill [HL]",

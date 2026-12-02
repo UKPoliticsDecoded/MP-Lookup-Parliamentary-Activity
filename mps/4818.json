@@ -55,12 +55,20 @@
   },
   "activity_summary": {
     "committee_attendance_pct": 100.0,
-    "committee_memberships": 0,
+    "committee_memberships": 1,
     "debate_contributions": 521,
     "voting_participation_pct": 81.14,
     "written_questions": 423
   },
   "committee_attendance": [
+    {
+      "attendance_pct": 100.0,
+      "committee": "Business, Innovation, Science and Trade Committee",
+      "committee_id": 365,
+      "is_current": true,
+      "meetings_attended": 1,
+      "meetings_available": 1
+    },
     {
       "attendance_pct": 100.0,
       "committee": "Foreign Affairs Committee",
@@ -119,7 +127,24 @@
     }
   ],
   "committees": {
-    "current": [],
+    "current": [
+      {
+        "committee": "Business, Innovation, Science and Trade Committee",
+        "committee_id": 365,
+        "file": "committees/business-innovation-science-and-trade.json",
+        "is_chair": false,
+        "is_current": true,
+        "roles": [
+          {
+            "end": null,
+            "is_chair": false,
+            "role": "Member",
+            "start": "2026-11-30"
+          }
+        ],
+        "slug": "business-innovation-science-and-trade"
+      }
+    ],
     "history": [
       {
         "committee": "Foreign Affairs Committee",

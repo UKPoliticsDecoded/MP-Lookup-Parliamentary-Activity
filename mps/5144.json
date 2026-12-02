@@ -31,7 +31,7 @@
   },
   "activity_summary": {
     "committee_attendance_pct": 100.0,
-    "committee_memberships": 3,
+    "committee_memberships": 2,
     "debate_contributions": 156,
     "voting_participation_pct": 81.38,
     "written_questions": 41
@@ -44,14 +44,6 @@
       "is_current": true,
       "meetings_attended": 0,
       "meetings_available": 0
-    },
-    {
-      "attendance_pct": 100.0,
-      "committee": "Public Administration and Constitutional Affairs Committee",
-      "committee_id": 327,
-      "is_current": true,
-      "meetings_attended": 60,
-      "meetings_available": 60
     },
     {
       "attendance_pct": null,
@@ -68,6 +60,14 @@
       "is_current": false,
       "meetings_attended": 0,
       "meetings_available": 0
+    },
+    {
+      "attendance_pct": 100.0,
+      "committee": "Public Administration and Constitutional Affairs Committee",
+      "committee_id": 327,
+      "is_current": false,
+      "meetings_attended": 60,
+      "meetings_available": 60
     }
   ],
   "committees": {
@@ -87,22 +87,6 @@
           }
         ],
         "slug": "highways-financing-bill"
-      },
-      {
-        "committee": "Public Administration and Constitutional Affairs Committee",
-        "committee_id": 327,
-        "file": "committees/public-administration-and-constitutional-affairs.json",
-        "is_chair": false,
-        "is_current": true,
-        "roles": [
-          {
-            "end": null,
-            "is_chair": false,
-            "role": "Member",
-            "start": "2024-10-28"
-          }
-        ],
-        "slug": "public-administration-and-constitutional-affairs"
       },
       {
         "committee": "Women and Equalities Committee",
@@ -137,6 +121,22 @@
           }
         ],
         "slug": "dogs-protection-of-livestock-amendment-bill-794"
+      },
+      {
+        "committee": "Public Administration and Constitutional Affairs Committee",
+        "committee_id": 327,
+        "file": "committees/public-administration-and-constitutional-affairs.json",
+        "is_chair": false,
+        "is_current": false,
+        "roles": [
+          {
+            "end": null,
+            "is_chair": false,
+            "role": "Member",
+            "start": "2024-10-28"
+          }
+        ],
+        "slug": "public-administration-and-constitutional-affairs"
       }
     ]
   },
