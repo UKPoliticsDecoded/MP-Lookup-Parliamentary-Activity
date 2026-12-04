@@ -240,7 +240,7 @@
         "committee": "Liaison Sub-Committee on Core Tasks of Select Committees",
         "committee_id": 841,
         "file": "committees/liaison-sub-committee-on-core-tasks-of-select-committees.json",
-        "is_chair": false,
+        "is_chair": true,
         "is_current": true,
         "roles": [
           {
@@ -248,6 +248,12 @@
             "is_chair": false,
             "role": "Member",
             "start": "2026-06-23"
+          },
+          {
+            "end": null,
+            "is_chair": true,
+            "role": "Chair",
+            "start": "2026-10-20"
           }
         ],
         "slug": "liaison-sub-committee-on-core-tasks-of-select-committees"

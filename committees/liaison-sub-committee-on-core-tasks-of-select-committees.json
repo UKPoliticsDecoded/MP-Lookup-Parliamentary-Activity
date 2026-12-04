@@ -6,7 +6,12 @@
     "meetings_with_attendance_published": 0
   },
   "category": "Select",
-  "chairs": [],
+  "chairs": [
+    {
+      "member_id": 1171,
+      "name": "Liam Byrne"
+    }
+  ],
   "contact": {
     "address": "Liaison Sub-Committee on Core Tasks of Select Committees, House of Commons, London, SW1A 0AA",
     "email": "liaisoncommittee@parliament.uk"
@@ -52,6 +57,12 @@
           "is_chair": false,
           "role": "Member",
           "start": "2026-06-23"
+        },
+        {
+          "end": null,
+          "is_chair": true,
+          "role": "Chair",
+          "start": "2026-10-20"
         }
       ]
     },
