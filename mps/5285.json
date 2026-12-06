@@ -30,7 +30,7 @@
     "written_questions": 234
   },
   "activity_summary": {
-    "committee_attendance_pct": 99.29,
+    "committee_attendance_pct": 100.0,
     "committee_memberships": 0,
     "debate_contributions": 302,
     "voting_participation_pct": 69.1,
@@ -62,12 +62,12 @@
       "meetings_available": 0
     },
     {
-      "attendance_pct": 99.29,
+      "attendance_pct": 100.0,
       "committee": "Transport Committee",
       "committee_id": 153,
       "is_current": false,
       "meetings_attended": 139,
-      "meetings_available": 140
+      "meetings_available": 139
     }
   ],
   "committees": {
@@ -129,7 +129,7 @@
         "is_current": false,
         "roles": [
           {
-            "end": null,
+            "end": "2026-11-30",
             "is_chair": false,
             "role": "Member",
             "start": "2024-10-21"

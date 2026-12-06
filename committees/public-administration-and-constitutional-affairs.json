@@ -594,6 +594,25 @@
     {
       "attendance": {
         "attendance_pct": 100.0,
+        "meetings_attended": 60,
+        "meetings_available": 60
+      },
+      "file": "mps/5144.json",
+      "member_id": 5144,
+      "name": "Richard Quigley",
+      "party": "Labour",
+      "roles": [
+        {
+          "end": "2026-11-30",
+          "is_chair": false,
+          "role": "Member",
+          "start": "2024-10-28"
+        }
+      ]
+    },
+    {
+      "attendance": {
+        "attendance_pct": 100.0,
         "meetings_attended": 5,
         "meetings_available": 5
       },

@@ -2,7 +2,7 @@
   "activity": {
     "current_members": 11,
     "formal_meetings_held": 223,
-    "mean_member_attendance_pct": 99.97,
+    "mean_member_attendance_pct": 100.0,
     "meetings_with_attendance_published": 204
   },
   "category": "Select",
@@ -983,6 +983,25 @@
       "roles": [
         {
           "end": "2025-10-27",
+          "is_chair": false,
+          "role": "Member",
+          "start": "2024-10-21"
+        }
+      ]
+    },
+    {
+      "attendance": {
+        "attendance_pct": 100.0,
+        "meetings_attended": 62,
+        "meetings_available": 62
+      },
+      "file": "mps/5358.json",
+      "member_id": 5358,
+      "name": "John Cooper",
+      "party": "Conservative",
+      "roles": [
+        {
+          "end": "2026-11-30",
           "is_chair": false,
           "role": "Member",
           "start": "2024-10-21"

@@ -2,7 +2,7 @@
   "activity": {
     "current_members": 11,
     "formal_meetings_held": 236,
-    "mean_member_attendance_pct": 97.24,
+    "mean_member_attendance_pct": 97.29,
     "meetings_with_attendance_published": 221
   },
   "category": "Select",
@@ -885,6 +885,25 @@
           "is_chair": false,
           "role": "Member",
           "start": "2024-10-21"
+        }
+      ]
+    },
+    {
+      "attendance": {
+        "attendance_pct": 100.0,
+        "meetings_attended": 45,
+        "meetings_available": 45
+      },
+      "file": "mps/5297.json",
+      "member_id": 5297,
+      "name": "Rebecca Paul",
+      "party": "Conservative",
+      "roles": [
+        {
+          "end": "2026-11-30",
+          "is_chair": false,
+          "role": "Member",
+          "start": "2025-12-01"
         }
       ]
     },
