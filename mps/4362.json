@@ -45,7 +45,7 @@
   },
   "activity_summary": {
     "committee_attendance_pct": 100.0,
-    "committee_memberships": 5,
+    "committee_memberships": 6,
     "debate_contributions": 1897,
     "voting_participation_pct": 87.73,
     "written_questions": 110
@@ -79,6 +79,14 @@
       "attendance_pct": null,
       "committee": "Financial Services and Markets Bill [Lords]",
       "committee_id": 858,
+      "is_current": true,
+      "meetings_attended": 0,
+      "meetings_available": 0
+    },
+    {
+      "attendance_pct": null,
+      "committee": "Procedure Committee",
+      "committee_id": 126,
       "is_current": true,
       "meetings_attended": 0,
       "meetings_available": 0
@@ -221,6 +229,28 @@
           }
         ],
         "slug": "financial-services-and-markets-bill-lords"
+      },
+      {
+        "committee": "Procedure Committee",
+        "committee_id": 126,
+        "file": "committees/procedure.json",
+        "is_chair": false,
+        "is_current": true,
+        "roles": [
+          {
+            "end": "2016-11-21",
+            "is_chair": false,
+            "role": "Member",
+            "start": "2015-07-13"
+          },
+          {
+            "end": null,
+            "is_chair": false,
+            "role": "Member",
+            "start": "2026-12-07"
+          }
+        ],
+        "slug": "procedure"
       },
       {
         "committee": "Social Housing Bill [Lords]",

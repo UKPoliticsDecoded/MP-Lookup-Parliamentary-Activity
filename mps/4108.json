@@ -52,7 +52,7 @@
   },
   "activity_summary": {
     "committee_attendance_pct": 100.0,
-    "committee_memberships": 2,
+    "committee_memberships": 1,
     "debate_contributions": 1309,
     "voting_participation_pct": 74.25,
     "written_questions": 282
@@ -70,7 +70,7 @@
       "attendance_pct": 100.0,
       "committee": "Procedure Committee",
       "committee_id": 126,
-      "is_current": true,
+      "is_current": false,
       "meetings_attended": 37,
       "meetings_available": 37
     }
@@ -92,13 +92,15 @@
           }
         ],
         "slug": "national-security-strategy-joint-committee"
-      },
+      }
+    ],
+    "history": [
       {
         "committee": "Procedure Committee",
         "committee_id": 126,
         "file": "committees/procedure.json",
         "is_chair": false,
-        "is_current": true,
+        "is_current": false,
         "roles": [
           {
             "end": null,
@@ -109,8 +111,7 @@
         ],
         "slug": "procedure"
       }
-    ],
-    "history": []
+    ]
   },
   "constituency": {
     "file": "constituencies/stone-great-wyrley-and-penkridge.json",
