@@ -33,7 +33,7 @@
   },
   "activity_summary": {
     "committee_attendance_pct": 100.0,
-    "committee_memberships": 1,
+    "committee_memberships": 2,
     "debate_contributions": 337,
     "voting_participation_pct": 67.45,
     "written_questions": 1644
@@ -46,6 +46,14 @@
       "is_current": true,
       "meetings_attended": 8,
       "meetings_available": 8
+    },
+    {
+      "attendance_pct": null,
+      "committee": "National Security Strategy (Joint Committee)",
+      "committee_id": 111,
+      "is_current": true,
+      "meetings_attended": 0,
+      "meetings_available": 0
     },
     {
       "attendance_pct": null,
@@ -73,6 +81,22 @@
           }
         ],
         "slug": "ecclesiastical"
+      },
+      {
+        "committee": "National Security Strategy (Joint Committee)",
+        "committee_id": 111,
+        "file": "committees/national-security-strategy-joint-committee.json",
+        "is_chair": false,
+        "is_current": true,
+        "roles": [
+          {
+            "end": null,
+            "is_chair": false,
+            "role": "Member",
+            "start": "2026-12-14"
+          }
+        ],
+        "slug": "national-security-strategy-joint-committee"
       }
     ],
     "history": [

@@ -30,7 +30,7 @@
   },
   "activity_summary": {
     "committee_attendance_pct": 100.0,
-    "committee_memberships": 4,
+    "committee_memberships": 3,
     "debate_contributions": 304,
     "voting_participation_pct": 57.62,
     "written_questions": 268
@@ -41,16 +41,8 @@
       "committee": "Defence Committee",
       "committee_id": 24,
       "is_current": true,
-      "meetings_attended": 54,
-      "meetings_available": 54
-    },
-    {
-      "attendance_pct": 100.0,
-      "committee": "National Security Strategy (Joint Committee)",
-      "committee_id": 111,
-      "is_current": true,
-      "meetings_attended": 41,
-      "meetings_available": 41
+      "meetings_attended": 55,
+      "meetings_available": 55
     },
     {
       "attendance_pct": 100.0,
@@ -75,6 +67,14 @@
       "is_current": false,
       "meetings_attended": 0,
       "meetings_available": 0
+    },
+    {
+      "attendance_pct": 100.0,
+      "committee": "National Security Strategy (Joint Committee)",
+      "committee_id": 111,
+      "is_current": false,
+      "meetings_attended": 41,
+      "meetings_available": 41
     },
     {
       "attendance_pct": null,
@@ -110,22 +110,6 @@
           }
         ],
         "slug": "defence"
-      },
-      {
-        "committee": "National Security Strategy (Joint Committee)",
-        "committee_id": 111,
-        "file": "committees/national-security-strategy-joint-committee.json",
-        "is_chair": false,
-        "is_current": true,
-        "roles": [
-          {
-            "end": null,
-            "is_chair": false,
-            "role": "Member",
-            "start": "2024-11-13"
-          }
-        ],
-        "slug": "national-security-strategy-joint-committee"
       },
       {
         "committee": "Select Committee on the Armed Forces Bill",
@@ -176,6 +160,22 @@
           }
         ],
         "slug": "armed-forces-commissioner-bill"
+      },
+      {
+        "committee": "National Security Strategy (Joint Committee)",
+        "committee_id": 111,
+        "file": "committees/national-security-strategy-joint-committee.json",
+        "is_chair": false,
+        "is_current": false,
+        "roles": [
+          {
+            "end": null,
+            "is_chair": false,
+            "role": "Member",
+            "start": "2024-11-13"
+          }
+        ],
+        "slug": "national-security-strategy-joint-committee"
       },
       {
         "committee": "Secure 16 to 19 Academies Bill",

@@ -44,12 +44,20 @@
   },
   "activity_summary": {
     "committee_attendance_pct": 100.0,
-    "committee_memberships": 1,
+    "committee_memberships": 2,
     "debate_contributions": 857,
     "voting_participation_pct": 83.09,
     "written_questions": 399
   },
   "committee_attendance": [
+    {
+      "attendance_pct": null,
+      "committee": "International Development Committee",
+      "committee_id": 98,
+      "is_current": true,
+      "meetings_attended": 0,
+      "meetings_available": 0
+    },
     {
       "attendance_pct": null,
       "committee": "Visitor Levy (England) Bill",
@@ -85,6 +93,22 @@
   ],
   "committees": {
     "current": [
+      {
+        "committee": "International Development Committee",
+        "committee_id": 98,
+        "file": "committees/international-development.json",
+        "is_chair": false,
+        "is_current": true,
+        "roles": [
+          {
+            "end": null,
+            "is_chair": false,
+            "role": "Member",
+            "start": "2026-12-14"
+          }
+        ],
+        "slug": "international-development"
+      },
       {
         "committee": "Visitor Levy (England) Bill",
         "committee_id": 860,
