@@ -1,10 +1,6 @@
 {
   "activity": {
     "annual": {
-      "2019": {
-        "debate_contributions": 1,
-        "debates_participated": 1
-      },
       "2020": {
         "debate_contributions": 88,
         "debates_participated": 35,
@@ -41,8 +37,8 @@
       }
     },
     "bills_sponsored": 3,
-    "debate_contributions": 1097,
-    "debates_participated": 196,
+    "debate_contributions": 1096,
+    "debates_participated": 195,
     "early_day_motions": 0,
     "oral_questions": 0,
     "petitions_presented": 0,
@@ -51,8 +47,8 @@
   "activity_summary": {
     "committee_attendance_pct": null,
     "committee_memberships": 0,
-    "debate_contributions": 1097,
-    "voting_participation_pct": 58.0,
+    "debate_contributions": 1096,
+    "voting_participation_pct": 57.95,
     "written_questions": 732
   },
   "committee_attendance": [],
@@ -216,11 +212,6 @@
   "thumbnail_url": "https://members-api.parliament.uk/api/Members/4475/Thumbnail",
   "voting": {
     "annual": {
-      "2019": {
-        "divisions_eligible": 2,
-        "divisions_voted": 2,
-        "voting_participation_pct": 100.0
-      },
       "2020": {
         "divisions_eligible": 190,
         "divisions_voted": 140,
@@ -259,9 +250,9 @@
     },
     "by_parliament": {
       "58th": {
-        "divisions_eligible": 1068,
-        "divisions_voted": 766,
-        "voting_participation_pct": 71.72
+        "divisions_eligible": 1066,
+        "divisions_voted": 764,
+        "voting_participation_pct": 71.67
       },
       "59th": {
         "divisions_eligible": 689,
@@ -269,13 +260,13 @@
         "voting_participation_pct": 36.72
       }
     },
-    "divisions_eligible": 1757,
-    "divisions_voted": 1019,
-    "voting_participation_pct": 58.0
+    "divisions_eligible": 1755,
+    "divisions_voted": 1017,
+    "voting_participation_pct": 57.95
   },
   "window": {
     "history_years": 7,
-    "window_end": "2026-12-20",
-    "window_start": "2019-12-20"
+    "window_end": "2026-12-21",
+    "window_start": "2019-12-21"
   }
 }

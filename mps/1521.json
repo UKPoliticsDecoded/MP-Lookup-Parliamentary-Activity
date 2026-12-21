@@ -60,7 +60,7 @@
     "committee_attendance_pct": 100.0,
     "committee_memberships": 1,
     "debate_contributions": 395,
-    "voting_participation_pct": 67.9,
+    "voting_participation_pct": 67.98,
     "written_questions": 808
   },
   "committee_attendance": [
@@ -493,11 +493,6 @@
   "thumbnail_url": "https://members-api.parliament.uk/api/Members/1521/Thumbnail",
   "voting": {
     "annual": {
-      "2019": {
-        "divisions_eligible": 2,
-        "divisions_voted": 0,
-        "voting_participation_pct": 0.0
-      },
       "2020": {
         "divisions_eligible": 190,
         "divisions_voted": 135,
@@ -536,9 +531,9 @@
     },
     "by_parliament": {
       "58th": {
-        "divisions_eligible": 1068,
+        "divisions_eligible": 1066,
         "divisions_voted": 749,
-        "voting_participation_pct": 70.13
+        "voting_participation_pct": 70.26
       },
       "59th": {
         "divisions_eligible": 689,
@@ -546,13 +541,13 @@
         "voting_participation_pct": 64.44
       }
     },
-    "divisions_eligible": 1757,
+    "divisions_eligible": 1755,
     "divisions_voted": 1193,
-    "voting_participation_pct": 67.9
+    "voting_participation_pct": 67.98
   },
   "window": {
     "history_years": 7,
-    "window_end": "2026-12-20",
-    "window_start": "2019-12-20"
+    "window_end": "2026-12-21",
+    "window_start": "2019-12-21"
   }
 }

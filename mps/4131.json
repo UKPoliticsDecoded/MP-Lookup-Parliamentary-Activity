@@ -1,11 +1,6 @@
 {
   "activity": {
     "annual": {
-      "2019": {
-        "debate_contributions": 2,
-        "debates_participated": 2,
-        "written_questions": 10
-      },
       "2020": {
         "bills_sponsored": 1,
         "debate_contributions": 759,
@@ -66,19 +61,19 @@
       }
     },
     "bills_sponsored": 5,
-    "debate_contributions": 7486,
-    "debates_participated": 5042,
+    "debate_contributions": 7484,
+    "debates_participated": 5040,
     "early_day_motions": 556,
     "oral_questions": 48,
     "petitions_presented": 9,
-    "written_questions": 5857
+    "written_questions": 5847
   },
   "activity_summary": {
     "committee_attendance_pct": 100.0,
     "committee_memberships": 1,
-    "debate_contributions": 7486,
-    "voting_participation_pct": 85.49,
-    "written_questions": 5857
+    "debate_contributions": 7484,
+    "voting_participation_pct": 85.47,
+    "written_questions": 5847
   },
   "committee_attendance": [
     {
@@ -657,11 +652,6 @@
   "thumbnail_url": "https://members-api.parliament.uk/api/Members/4131/Thumbnail",
   "voting": {
     "annual": {
-      "2019": {
-        "divisions_eligible": 2,
-        "divisions_voted": 2,
-        "voting_participation_pct": 100.0
-      },
       "2020": {
         "divisions_eligible": 190,
         "divisions_voted": 159,
@@ -700,9 +690,9 @@
     },
     "by_parliament": {
       "58th": {
-        "divisions_eligible": 1068,
-        "divisions_voted": 881,
-        "voting_participation_pct": 82.49
+        "divisions_eligible": 1066,
+        "divisions_voted": 879,
+        "voting_participation_pct": 82.46
       },
       "59th": {
         "divisions_eligible": 689,
@@ -710,13 +700,13 @@
         "voting_participation_pct": 90.13
       }
     },
-    "divisions_eligible": 1757,
-    "divisions_voted": 1502,
-    "voting_participation_pct": 85.49
+    "divisions_eligible": 1755,
+    "divisions_voted": 1500,
+    "voting_participation_pct": 85.47
   },
   "window": {
     "history_years": 7,
-    "window_end": "2026-12-20",
-    "window_start": "2019-12-20"
+    "window_end": "2026-12-21",
+    "window_start": "2019-12-21"
   }
 }

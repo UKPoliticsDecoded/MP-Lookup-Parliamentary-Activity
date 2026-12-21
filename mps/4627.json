@@ -206,11 +206,6 @@
   "thumbnail_url": "https://members-api.parliament.uk/api/Members/4627/Thumbnail",
   "voting": {
     "annual": {
-      "2019": {
-        "divisions_eligible": 2,
-        "divisions_voted": 1,
-        "voting_participation_pct": 50.0
-      },
       "2020": {
         "divisions_eligible": 190,
         "divisions_voted": 154,
@@ -239,18 +234,18 @@
     },
     "by_parliament": {
       "58th": {
-        "divisions_eligible": 1068,
-        "divisions_voted": 566,
+        "divisions_eligible": 1066,
+        "divisions_voted": 565,
         "voting_participation_pct": 53.0
       }
     },
-    "divisions_eligible": 1068,
-    "divisions_voted": 566,
+    "divisions_eligible": 1066,
+    "divisions_voted": 565,
     "voting_participation_pct": 53.0
   },
   "window": {
     "history_years": 7,
-    "window_end": "2026-12-20",
-    "window_start": "2019-12-20"
+    "window_end": "2026-12-21",
+    "window_start": "2019-12-21"
   }
 }

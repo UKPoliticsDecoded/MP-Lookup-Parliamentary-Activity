@@ -1,10 +1,6 @@
 {
   "activity": {
     "annual": {
-      "2019": {
-        "debate_contributions": 1,
-        "debates_participated": 1
-      },
       "2020": {
         "debate_contributions": 117,
         "debates_participated": 79,
@@ -49,8 +45,8 @@
       }
     },
     "bills_sponsored": 4,
-    "debate_contributions": 714,
-    "debates_participated": 363,
+    "debate_contributions": 713,
+    "debates_participated": 362,
     "early_day_motions": 0,
     "oral_questions": 23,
     "petitions_presented": 1,
@@ -59,8 +55,8 @@
   "activity_summary": {
     "committee_attendance_pct": 100.0,
     "committee_memberships": 0,
-    "debate_contributions": 714,
-    "voting_participation_pct": 87.82,
+    "debate_contributions": 713,
+    "voting_participation_pct": 87.81,
     "written_questions": 4775
   },
   "committee_attendance": [
@@ -520,11 +516,6 @@
   "thumbnail_url": "https://members-api.parliament.uk/api/Members/4384/Thumbnail",
   "voting": {
     "annual": {
-      "2019": {
-        "divisions_eligible": 2,
-        "divisions_voted": 2,
-        "voting_participation_pct": 100.0
-      },
       "2020": {
         "divisions_eligible": 190,
         "divisions_voted": 185,
@@ -563,9 +554,9 @@
     },
     "by_parliament": {
       "58th": {
-        "divisions_eligible": 1068,
-        "divisions_voted": 1000,
-        "voting_participation_pct": 93.63
+        "divisions_eligible": 1066,
+        "divisions_voted": 998,
+        "voting_participation_pct": 93.62
       },
       "59th": {
         "divisions_eligible": 689,
@@ -573,13 +564,13 @@
         "voting_participation_pct": 78.81
       }
     },
-    "divisions_eligible": 1757,
-    "divisions_voted": 1543,
-    "voting_participation_pct": 87.82
+    "divisions_eligible": 1755,
+    "divisions_voted": 1541,
+    "voting_participation_pct": 87.81
   },
   "window": {
     "history_years": 7,
-    "window_end": "2026-12-20",
-    "window_start": "2019-12-20"
+    "window_end": "2026-12-21",
+    "window_start": "2019-12-21"
   }
 }
